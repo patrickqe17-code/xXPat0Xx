@@ -49,3 +49,5 @@ Estas tarjetas se actualizarán automáticamente cada vez que subas código o tr
 * 🎯 **Enfoque actual:** Estudiando algoritmos, estructuras de datos y lógica matemática aplicada a la programación.
 * ⚡ **Filosofía de código:** Buscar la máxima eficiencia y optimización, igual que en la aerodinámica de un auto de carreras.
 * 🌐 **Contacto:** ¡Puedes revisar mis repositorios para ver en qué proyectos estoy trabajando!
+
+  
